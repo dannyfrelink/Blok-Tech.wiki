@@ -1,4 +1,4 @@
-# Job stories & Requirements list:
+## Job stories & Requirements list:
 
 **1. Wanneer ik gematcht ben, wil ik iemand kunnen berichten, zodat ik met hen in contact kan komen.**
       -	Chatfunctie

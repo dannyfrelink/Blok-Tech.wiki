@@ -33,9 +33,9 @@
 **5. Wanneer ik een nieuwe match heb, wil ik een melding ontvangen, zodat ik met diegene kan gaan chatten.**
 
 - Pop-up in je scherm
-     o Buiten app gewoon boven in je scherm
-     o In de app midden in het scherm
-          * "Stuur ... het eerste chatbericht"
+     Buiten app gewoon boven in je scherm
+     In de app midden in het scherm
+          "Stuur ... het eerste chatbericht"
 - Een ‘1’ bij de matches pagina
 - Nieuwe match gehighlight
 

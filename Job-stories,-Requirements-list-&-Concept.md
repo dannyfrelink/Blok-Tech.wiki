@@ -2,42 +2,42 @@
 
 **1. Wanneer ik gematcht ben, wil ik iemand kunnen berichten, zodat ik met hen in contact kan komen.**
 
-      -	Chatfunctie
-      -	Lijst met gematchte mensen
-      -	Berichtenlijst
-      -	Profielfoto
-      -	Melding bij bericht
+- Chatfunctie
+- Lijst met gematchte mensen
+- Berichtenlijst
+- Profielfoto
+- Melding bij bericht
 
 **2. Wanneer ik mensen zoek, wil ik kunnen filteren, zodat ik gepastere mensen kan vinden.**
 
-      -	Afstand
-      -	Geslacht
-      -	Leeftijd
-      -	Interesses
+- Afstand
+- Geslacht
+- Leeftijd
+- Interesses
 
 **3. Wanneer ik een leuk iemand vind, wil ik diegene kunnen liken, zodat ik diegene makkelijk terug kan vinden.**
 
-      -	Goedkeurmogelijkheid
-      -	Afkeurmogelijkheid
-      -	Profielen persoon
-      -	Korte samenvatting profiel
+- Goedkeurmogelijkheid
+- Afkeurmogelijkheid
+- Profielen persoon
+- Korte samenvatting profiel
 
 **4. Wanneer ik nieuw ben op de app, wil ik een leuk profiel maken, zodat mensen mij sneller zullen liken.**
 
-      - Foto toevoegen
-      -	Interesses invullen
-      -	Geslacht en leeftijd invullen
-      -	Waar je naar opzoek bent invullen
-      -	Locatie invullen (locatievoorzieningen)
+- Foto toevoegen
+- Interesses invullen
+- Geslacht en leeftijd invullen
+- Waar je naar opzoek bent invullen
+- Locatie invullen (locatievoorzieningen)
 
 **5. Wanneer ik een nieuwe match heb, wil ik een melding ontvangen, zodat ik met diegene kan gaan chatten.**
 
-      -	Pop-up in je scherm
-            o Buiten app gewoon boven in je scherm
-            o In de app midden in het scherm
-                  * “Stuur … het eerste chatbericht”
-      -	Een ‘1’ bij de matches pagina
-      -	Nieuwe match gehighlight
+- Pop-up in je scherm
+     o Buiten app gewoon boven in je scherm
+     o In de app midden in het scherm
+          * “Stuur … het eerste chatbericht”
+- Een ‘1’ bij de matches pagina
+- Nieuwe match gehighlight
 
 ## Concept:
 

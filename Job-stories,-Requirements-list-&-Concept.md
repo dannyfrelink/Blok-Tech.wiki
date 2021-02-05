@@ -35,7 +35,7 @@
 - Pop-up in je scherm
      o Buiten app gewoon boven in je scherm
      o In de app midden in het scherm
-          * “Stuur … het eerste chatbericht”
+          * "Stuur ... het eerste chatbericht"
 - Een ‘1’ bij de matches pagina
 - Nieuwe match gehighlight
 

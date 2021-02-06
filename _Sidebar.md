@@ -8,7 +8,7 @@
 
 ### Front-end:
 
-[Progressive Enhancement Findings](https://github.com/dannyfrelink/Blok-Tech/wiki/Front-end-Week-1:-Progressive-Enhancement-Findings)
+* [Progressive Enhancement Findings](https://github.com/dannyfrelink/Blok-Tech/wiki/Front-end-Week-1:-Progressive-Enhancement-Findings)
 
 
 

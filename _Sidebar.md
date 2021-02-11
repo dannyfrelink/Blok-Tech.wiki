@@ -9,7 +9,7 @@
 ### Front-end:
 
 * [Progressive Enhancement Findings](https://github.com/dannyfrelink/Blok-Tech/wiki/Front-end-Week-1:-Progressive-Enhancement-Findings)
-* [Codeplan] (https://github.com/dannyfrelink/Blok-Tech/wiki/Front-end-Week-2:-Codeplan)
+* [Codeplan](https://github.com/dannyfrelink/Blok-Tech/wiki/Front-end-Week-2:-Codeplan)
 
 
 

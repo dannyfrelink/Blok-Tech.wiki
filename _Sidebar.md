@@ -1,6 +1,7 @@
 ### Project Tech:
 
 * [Job stories, Requirement list, Concept & Wireframes](https://github.com/dannyfrelink/Blok-Tech/wiki/Project-Tech-Week-1:-Job-stories,-Requirements-list,-Concept-&-Wireframes)
+* [Docs, Git it & Building](https://github.com/dannyfrelink/Blok-Tech/wiki/Project-Tech-Week-2:-Docs,-Git-it,-Building)
 
 ### Back-end:
 

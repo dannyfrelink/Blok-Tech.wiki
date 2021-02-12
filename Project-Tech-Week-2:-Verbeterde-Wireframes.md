@@ -1,3 +1,3 @@
 Aangezien ik in week 1 maar een hele globale wireframe had gemaakt, had ik nog geen goede basis om te kunnen beginnen met coderen. Met dit in gedachte leek het mij handig om dus een Hi-Fi prototype te maken, zodat ik gericht kan gaan bouwen aan mijn website. Hieronder is het resultaat te zien van mijn verbeterde wireframes.
 
-![Verbeterde Wireframes](https://github.com/dannyfrelink/Blok-Tech/blob/main/Images/Verbeterde%20Wireframes.png)
+![Verbeterde Wireframes](https://github.com/dannyfrelink/Blok-Tech/blob/main/Images/Vebeterde%20Wireframes.png)

@@ -10,8 +10,6 @@ Vervolgens ben ik verder gegaan met het kijken naar het onderdeel Git it. Hier w
 
 ## Building
 
-Tot slot was het tijd om te gaan beginnen met het bouwen van mijn matching applicatie. Hiervoor ben ik eerst begonnen met het maken van nieuwe ![wireframes](https://github.com/dannyfrelink/Blok-Tech/blob/main/Images/Vebeterde%20Wireframes.png), aangezien die van week 1 niet veel informatie gaven. Nadat ik de schermen in Illustrator helemaal had uitgewerkt, was het tijd om te gaan beginnen met het maken van mijn applicatie in HTML en CSS.
+Tot slot was het tijd om te gaan beginnen met het bouwen van mijn matching applicatie. Hiervoor ben ik eerst begonnen met het maken van nieuwe [wireframes](https://github.com/dannyfrelink/Blok-Tech/wiki/Project-Tech-Week-2:-Verbeterde-Wireframes), aangezien die van week 1 niet veel informatie gaven. Nadat ik de schermen in Illustrator helemaal had uitgewerkt, was het tijd om te gaan beginnen met het maken van mijn applicatie in HTML en CSS.
 
 Ik heb gekozen om het scherm uit te werken waar de meeste informatie op te vinden was. Deze pagina heb ik eerst helemaal uitgewerkt in HTML door alle onderdelen toe te voegen. Aangezien het toen nog totaal niet leek op mijn wireframes, heb ik ook CSS toegevoegd om hier voor te zorgen. Wanneer ik dit had toegevoegd, zag mijn gecodeerde applicatie er vrijwel hetzelfde uit als mijn gemaakte wireframe.
-
-

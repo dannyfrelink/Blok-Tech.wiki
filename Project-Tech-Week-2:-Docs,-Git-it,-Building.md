@@ -7,3 +7,11 @@ Ik ben begonnen met research doen naar waar een goede Readme uit bestaat, maar o
 ## Git it
 
 Vervolgens ben ik verder gegaan met het kijken naar het onderdeel Git it. Hier was een tutorial voor gegeven om meer te leren over het pushen vanaf je terminal naar Github. Aangezien ik al bezig was geweest met het pushen van mijn werk, vond ik dit erg makkelijk. Ik vond het wel fijn om even te kunnen testen of ik wel echt op de hoogte was van de dingen die ik zou moeten weten.
+
+## Building
+
+Tot slot was het tijd om te gaan beginnen met het bouwen van mijn matching applicatie. Hiervoor ben ik eerst begonnen met het maken van nieuwe ![wireframes](https://github.com/dannyfrelink/Blok-Tech/blob/main/Images/Vebeterde%20Wireframes.png), aangezien die van week 1 niet veel informatie gaven. Nadat ik de schermen in Illustrator helemaal had uitgewerkt, was het tijd om te gaan beginnen met het maken van mijn applicatie in HTML en CSS.
+
+Ik heb gekozen om het scherm uit te werken waar de meeste informatie op te vinden was. Deze pagina heb ik eerst helemaal uitgewerkt in HTML door alle onderdelen toe te voegen. Aangezien het toen nog totaal niet leek op mijn wireframes, heb ik ook CSS toegevoegd om hier voor te zorgen. Wanneer ik dit had toegevoegd, zag mijn gecodeerde applicatie er vrijwel hetzelfde uit als mijn gemaakte wireframe.
+
+

@@ -6,6 +6,7 @@
 
 ### Back-end:
 
+* [Templating engine research](https://github.com/dannyfrelink/Blok-Tech/wiki/Back-end-Week-2:-Templating-engine-research)
 
 
 ### Front-end:

@@ -14,7 +14,7 @@ doT.js is een klein, efficiënt, snel en lichte templating engine die zichzelf o
 
 ## 4. EJS
 
-Embedded Javascript Templates (EJS) is een lichte oplossing voor het creëren van HTML markup met simpele Javascript code. Denk niet na over het fatsoenlijk organiseren van jouw werk; het is Javascript all the way. Snelle code uitvoering en gemakkelijk debuggen maakt dit de perfecte templating engine voor degene die HTML werk willen combineren met hun favoriete taal (waarschijnlijk Javascript. Wat betreft uitvoering, je kan een indrukwekkend snel programma verwachten wanneer je met EJS werkt.
+Embedded Javascript Templates (EJS) is een lichte oplossing voor het creëren van HTML markup met simpele Javascript code. Denk niet na over het fatsoenlijk organiseren van jouw werk; het is Javascript all the way. Snelle code uitvoering en gemakkelijk debuggen maakt dit de perfecte templating engine voor degene die HTML werk willen combineren met hun favoriete taal (waarschijnlijk Javascript). Wat betreft uitvoering, je kan een indrukwekkend snel programma verwachten wanneer je met EJS werkt.
 
 ## 5. Nunjucks
 

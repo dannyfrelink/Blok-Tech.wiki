@@ -1,3 +1,16 @@
+### Concept
+
+* Ideeën & Concept
+* Job Stories & Requirements
+* Interface
+* Design * Styling
+
+### Server-side
+
+* Template engine
+
+
+
 ### Project Tech:
 
 * [Job stories, Requirement list, Concept & Wireframes](https://github.com/dannyfrelink/Blok-Tech/wiki/Project-Tech-Week-1:-Job-stories,-Requirements-list,-Concept-&-Wireframes)

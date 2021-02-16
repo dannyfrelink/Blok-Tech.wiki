@@ -1,7 +1,3 @@
-Only html sketch of design; - visualise what user will see and what’s possible
-html + css sketch of design - short description of changes in layout
-html + css + js sketch of design - short description of extra functionalities
-
 ## HTML plan
 
 Wat betreft het plan om mijn HTML document te gaan schrijven, heb ik het volgende bedacht. Ik ga beginnen met het schrijven van één van mijn webpagina's. Hiervoor ga ik mijn body opdelen in 4 verschillende blokken. Deze blokken ga ik allemaal uitwerken om zo mijn hele algemene pagina te schrijven. Vervolgens ga ik de footer toevoegen aan mijn HTML met hierin de vooruitgang van het aanmaken van mijn profiel. Tot slot voeg ik de vorige en volgende buttons nog toe aan mijn HTML bestand om zo alles erin te hebben staan.

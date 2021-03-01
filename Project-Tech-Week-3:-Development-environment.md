@@ -6,7 +6,7 @@ Verder heb ik gekeken naar het aanpassen van verschillende settings in mijn Code
 
 ## Linters
 
-Aangezien ik nog nooit heb gewerkt met linters, moest ik eerst beginnen met onderzoek doen naar welke verschillende opties er allemaal waren. Al snel vond ik deze drie opties: ktlint, eslint en tslint. Aangezien er intens veel opties zijn, besloot ik om mij te richten op deze drie in mijn verdere onderzoek.
+Aangezien ik nog nooit heb gewerkt met linters, moest ik eerst beginnen met onderzoek doen naar welke verschillende opties er allemaal waren. Al snel vond ik deze drie opties: ktlint, tslint en eslint. Aangezien er intens veel opties zijn, besloot ik om mij te richten op deze drie in mijn verdere onderzoek.
 
 ### Ktlint
 
@@ -14,17 +14,17 @@ Ktlint heeft geen configuration file en houdt hiermee dus "officiële" stijl aan
 
 Wanneer ik meer informatie naast deze website wilde proberen op te zoeken over ktlint, kon ik weinig vinden. Ook het vinden van een eventuele download mogelijkheid was nergens te bekennen. Om deze reden heb ik besloten om geen gebruik te gaan maken van ktlint.
 
+### Tslint
+
+Tslint kwam ik tegen in de extension workshop en besloot ik zelf uit te gaan proberen. De werking van tslint vond ik lastig om te begrijpen, omdat ik weinig uitleg hierover kon terugvinden. Hierin merkte ik wel dat tslint niet één van de grootste linters is. Na een lange tijd geprobeerd te hebben om dit fatsoenlijk aan de praat te krijgen, besloot ik om deze linter links te laten liggen en verder te kijken.
+
 ### Eslint
 
 Aangezien ik over eslint maar weinig tekstuele uitleg kon vinden, besloot ik om het zelf uit te gaan testen. Ik heb hiervoor eerst eslint gedownload in mijn terminal, zodat deze in mijn devDependencies terecht kwam. Hierna ging ik kijken wat dit voor effect had op mijn werk. Ik had toestemming gegeven om al mijn werk te bekijken, maar er gebeurde maar niks. 
 
-Vervolgens heb ik een YouTube video gekeken die meer uitleg gaf over het customizen van eslint. Dit zag er allemaal erg handig uit, maar kreeg ik niet aan de praat. Uiteindelijk had ik in een artikel gevonden dat je door npx te gebruiken ook een file kon aanmaken om eslint in te customizen. Dit was soort van gelukt, maar bracht een klein JSON documentje met zich mee en gaf eindeloos veel errors aan mijn document op onderdelen die ik samen met een docent heb uitgevoerd.
+Vervolgens heb ik een YouTube video gekeken die meer uitleg gaf over het customizen van eslint. Dit zag er allemaal erg handig uit, maar kreeg ik niet aan de praat. Uiteindelijk vond ik in de extension market ook eslint terug en besloot ik 'm daar te installeren. Bij deze uitleg stond dat je een code moest invullen in je terminal en dit besloot ik te doen. Nadat ik dit had gedaan, kreeg ik de opties die ik eerder in de YouTube video had gezien. Deze stappen heb ik allemaal gevolgd en vervolgens werd een .eslintrc.json file toegevoegd met mijn regels.
 
-Aangezien dit mij allemaal erg onwaarschijnlijk leek, vond ik het behoorlijk veel werk om ervoor te zorgen dat eslint fatsoenlijk bij mij ging werken. Om die reden heb ik besloten om eslint weer te verwijderen en op zoek te gaan naar een andere linter.
-
-### Tslint
-
-
+Nadat ik een tijdje heb geprobeerd om te werken met eslint en mijn errors hiermee heb aangepast, ben ik tot de conclusie gekomen dat ik eslint erg prettig vind werken. Ook het disabelen van eventuele errors vind ik erg handig om in mijn code toe te passen.
 
 ## Formatters
 
@@ -37,5 +37,3 @@ https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it
 https://sourcelevel.io/blog/ktlint-or-detekt-which-linter-to-choose
 
 https://www.youtube.com/watch?v=qhuFviJn-es
-
-https://eslint.org/docs/user-guide/getting-started#:~:text=ESLint%20is%20a%20tool%20for,uses%20Espree%20for%20JavaScript%20parsing.

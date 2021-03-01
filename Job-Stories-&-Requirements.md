@@ -22,7 +22,7 @@
 - Profielen persoon
 - Korte samenvatting profiel
 
-**4. Wanneer ik nieuw ben op de app, wil ik een leuk profiel maken, zodat mensen mij sneller zullen liken.**
+**4. Wanneer ik een profiel registreer op de app, wil ik mijn reizen en interesses opgeven, zodat ik sneller match met soortgelijke reisliefhebbers.**
 
 - Foto toevoegen
 - Interesses invullen

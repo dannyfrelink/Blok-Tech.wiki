@@ -34,7 +34,13 @@ Als eerste ben ik begonnen met de formatter die ik het meeste voorbij heb zien k
 
 Nadat Prettier al mijn code in de stijl had omgezet, merkte ik al gauw iets waar ik niet tevreden over was. Dit was dat de tabgrootte van Prettier 2 spaties is in plaats van 4. Ik vind dit erg onoverzichtelijk staan en dat wil ik dus aanpassen. Ik heb eindeloos onderzoek gedaan naar hoe dit kwam en, ook al heb ik vele manieren gevonden, helaas werkte er geen één voor mij. Ook al is de manier waarop alles werd aangepast allemaal goed, veranderd het het dus op een manier die mij niet aanspreekt en besloot ik dus verder te zoeken naar andere opties.
 
+### Editorconfig
 
+Aangezien het mij niet lukte om Prettier aan de praat te krijgen, besloot ik een commit terug te gaan en opnieuw te beginnen. Dit keer besloot ik om Editorconfig uit te gaan proberen in mijn code editor. Hiervoor heb ik deze in mijn terminal gedownload en vervolgens, zoals de beschrijving aangaf, een .editorconfig file aangemaakt. 
+
+In deze file kan ik aangeven hoe ik wil dat mijn code editor eruit komt te zien. Denk bijvoorbeeld aan wat voor stijl ik wil gebruiken voor mijn indents en hoe groot deze moeten zijn. Hiermee heb ik even zitten spelen en ik besloot om de _'indent-style = tab'_ van de default "4" aan te passen naar "3", zodat mijn scherm iets compacter wordt.
+
+Al met al ben ik erg tevreden over hoe Editorconfig werkt, maar vind ik het nog wel lastig om goed allemaal te kunnen vinden wat je er mee zou kunnen doen. Voor nu hou ik het bij het aanpassen van mijn indent-style en -size. 
 
 https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it
 
@@ -43,3 +49,7 @@ https://sourcelevel.io/blog/ktlint-or-detekt-which-linter-to-choose
 https://www.youtube.com/watch?v=qhuFviJn-es
 
 https://prettier.io/docs/en/options.html
+
+https://www.youtube.com/watch?v=_fcQDS1iTPw
+
+https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig

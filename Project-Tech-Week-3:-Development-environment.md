@@ -41,3 +41,5 @@ https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it
 https://sourcelevel.io/blog/ktlint-or-detekt-which-linter-to-choose
 
 https://www.youtube.com/watch?v=qhuFviJn-es
+
+https://prettier.io/docs/en/options.html

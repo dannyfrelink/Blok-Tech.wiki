@@ -28,7 +28,11 @@ Nadat ik een tijdje heb geprobeerd om te werken met eslint en mijn errors hierme
 
 ## Formatters
 
+### Prettier
 
+Als eerste ben ik begonnen met de formatter die ik het meeste voorbij heb zien komen en dat is Prettier. Aangezien ik er een hoop over zou kunnen lezen, maar misschien maar weinig van de werking zou begrijpen, besloot ik om het uit te gaan testen. Ik heb de hele download cyclus van Prettier doorlopen en vervolgens ging het aan het werk op mijn code.
+
+Nadat Prettier al mijn code in de stijl had omgezet, merkte ik al gauw iets waar ik niet tevreden over was. Dit was dat de tabgrootte van Prettier 2 spaties is in plaats van 4. Ik vind dit erg onoverzichtelijk staan en dat wil ik dus aanpassen. Ik heb eindeloos onderzoek gedaan naar hoe dit kwam en, ook al heb ik vele manieren gevonden, helaas werkte er geen één voor mij. Ook al is de manier waarop alles werd aangepast allemaal goed, veranderd het het dus op een manier die mij niet aanspreekt en besloot ik dus verder te zoeken naar andere opties.
 
 
 

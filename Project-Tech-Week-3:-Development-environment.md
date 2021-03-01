@@ -40,7 +40,9 @@ Aangezien het mij niet lukte om Prettier aan de praat te krijgen, besloot ik een
 
 In deze file kan ik aangeven hoe ik wil dat mijn code editor eruit komt te zien. Denk bijvoorbeeld aan wat voor stijl ik wil gebruiken voor mijn indents en hoe groot deze moeten zijn. Hiermee heb ik even zitten spelen en ik besloot om de _'indent-style = tab'_ van de default "4" aan te passen naar "3", zodat mijn scherm iets compacter wordt.
 
-Al met al ben ik erg tevreden over hoe Editorconfig werkt, maar vind ik het nog wel lastig om goed allemaal te kunnen vinden wat je er mee zou kunnen doen. Voor nu hou ik het bij het aanpassen van mijn indent-style en -size. 
+Al met al ben ik erg tevreden over hoe Editorconfig werkt, maar vind ik het nog wel lastig om goed allemaal te kunnen vinden wat je er mee zou kunnen doen. Voor nu hou ik het bij het aanpassen van mijn indent-style en -size.
+
+## Bronnen
 
 https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it
 

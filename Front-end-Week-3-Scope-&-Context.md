@@ -47,8 +47,6 @@ function myFunction() {
 }
 ```
 
-Bron Scope: https://www.w3schools.com/js/js_scope.asp#:~:text=JavaScript%20has%20function%20scope%3A%20Each,visible)%20from%20outside%20the%20function.
-
 ## Context
 
 Bij JavaScript gebruiken _this_ op dezelfde manier als in de natuurlijke taal. We schrijven liever deze zin: "My mom turned blue, this is very concerning.", in plaats van "My mom turned blue. My mom turning blue is very concerning.". Doordat we de context weten van _this_, weten we wat zo concerning is. In Javascript geldt hiervoor het volgende. We gebruiken _this_ als een shortcut/verwijzing. Het verwijst naar objecten/variabelen en we gebruiken het in context.
@@ -101,3 +99,9 @@ console.log(obj.method() === obj);
 console.log(x_obj.y_obj.method() === x_obj)
 // => False
 ```
+
+## Bronnen
+
+Scope: https://www.w3schools.com/js/js_scope.asp#:~:text=JavaScript%20has%20function%20scope%3A%20Each,visible)%20from%20outside%20the%20function.
+
+Context: https://blog.pragmatists.com/the-many-faces-of-this-in-javascript-5f8be40df52e

@@ -10,4 +10,7 @@
 
 
 
+### Front-end
 
+* [Progressive Enhancement](https://github.com/dannyfrelink/Blok-Tech/wiki/Front-end-Week-1:-Progressive-Enhancement-Findings)
+* [Scope & Context](https://github.com/dannyfrelink/Blok-Tech/wiki/Front-end-Week-3:-Scope-&-Context)

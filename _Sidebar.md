@@ -7,7 +7,7 @@
 ### Research
 
 * [Template Engine](https://github.com/dannyfrelink/Blok-Tech/wiki/Back-end-Week-2:-Templating-engine-research)
-* [Development Environment](https://github.com/dannyfrelink/Blok-Tech/wiki/Project-Tech-Week-3:-Development-environment)
+* [Text Editor, Linters & Formatters](https://github.com/dannyfrelink/Blok-Tech/wiki/Project-Tech-Week-3:-Development-environment)
 
 
 

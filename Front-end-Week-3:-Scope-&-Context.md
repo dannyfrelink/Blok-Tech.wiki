@@ -102,6 +102,6 @@ console.log(x_obj.y_obj.method() === x_obj)
 
 ## Bronnen
 
-Scope: https://www.w3schools.com/js/js_scope.asp#:~:text=JavaScript%20has%20function%20scope%3A%20Each,visible)%20from%20outside%20the%20function.
+Scope: JavaScript Scope. (z.d.). W3schools. Geraadpleegd op 4 maart 2021, van https://www.w3schools.com/js/js_scope.asp#:%7E:text=JavaScript%20has%20function%20scope%3A%20Each,visible)%20from%20outside%20the%20function.
 
-Context: https://blog.pragmatists.com/the-many-faces-of-this-in-javascript-5f8be40df52e
+Context: Witkowski, M. (2017, 6 oktober). The many faces of `this` in javascript. Pragmatists. https://blog.pragmatists.com/the-many-faces-of-this-in-javascript-5f8be40df52e

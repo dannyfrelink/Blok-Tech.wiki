@@ -36,3 +36,9 @@ var myFunc() {
   alert(name);
 }
 ```
+
+### Bronnen
+
+Closures. (z.d.). Mozilla. Geraadpleegd op 6 maart 2021, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
+
+Ram, P. (2018, 16 januari). A simple guide to help you understand closures in JavaScript. Medium. https://medium.com/@prashantramnyc/javascript-closures-simplified-d0d23fa06ba4

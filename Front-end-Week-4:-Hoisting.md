@@ -61,3 +61,7 @@ elem.innerHTML = x + " " + y;           // Display x and y
 
 y = 7;    // Assign 7 to y
 ```
+
+### Bronnen:
+
+JavaScript Hoisting. (z.d.). W3schools. Geraadpleegd op 6 maart 2021, van https://www.w3schools.com/js/js_hoisting.asp

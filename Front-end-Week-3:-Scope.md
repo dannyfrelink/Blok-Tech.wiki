@@ -6,7 +6,7 @@ In JavaScript wordt er vaak gesproken over de term _Scope_. Binnen deze term zij
 
 Bij de Local Scope wordt de variabele die bij de functie hoort genesteld binnen de functie. Doordat het binnen de functie verwerkt is, kan deze variabele ook alleen maar binnen deze functie aangeroepen worden. Dit betekent dus dat de variabele local is in de functie. Hieronder is een voorbeeld te zien van een Local Scope:
 
-```
+```js
 // code here can NOT use carName
 
 function myFunction() {
@@ -21,7 +21,7 @@ function myFunction() {
 
 Wanneer een variabele buiten de functie wordt aangemaakt, wordt er gesproken van een _Global Scope_. Doordat de variabele buiten de functie is aangemaakt, is het mogelijk om deze variabele in het gehele JavaScript bestand te gebruiken, wat het dus global maakt. Hieronder is een voorbeeld te zien van een Global Scope:
 
-```
+```js
 var carName = "Volvo";
 
 // code here can use carName
@@ -37,7 +37,7 @@ function myFunction() {
 
 Wanneer er een variabele binnen een functie wordt aangemaakt, maar er geen var, const of let aan mee wordt gegeven. Wordt er vanuit gegaan dat deze variabele global is. In dit geval wordt deze variabele dus automatisch toegevoegd aan de Global Scope. Hieronder is een voorbeeld te zien van een Automatische Global Scope, waarbij _carName_ dus automatisch een Global Scope is geworden:
 
-```
+```js
 myFunction();
 
 // code here can use carName

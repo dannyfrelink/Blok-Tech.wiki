@@ -6,7 +6,7 @@ Bij JavaScript gebruiken _this_ op dezelfde manier als in de natuurlijke taal. W
 
 Wanneer je iemand hoort zeggen "This is very concerning", probeer je hoogstwaarschijnlijk _this_ te connecten aan dingen op je heen of de laatste situatie. In de browser gebeurd die ook heel vaak. Door vele developers wordt _this_ toegevoegd, zonder hier enige context aan mee te geven. Onze browser doet vervolgens heel hard z'n best om te _this_ te begrijpen in referentie tot een global object. Hieronder is te zien dat _this_ buiten een functie verwijst naar het global object (window object):
 
-```
+```js
 var a = 15;
 console.log(this.a);
 // => 15
@@ -22,7 +22,7 @@ In de natuurlijke taal kan _this_ op dezelfde manier gebruikt worden, maar een c
 - True = functie is aangeroepen als methode van een object;
 - False = functie is aangeroepen als methode van object 'y_obj', dus dat is de context.
 
-```
+```js
 function fx () {
     return this;
 }

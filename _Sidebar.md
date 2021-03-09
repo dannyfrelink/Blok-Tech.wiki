@@ -9,6 +9,7 @@
 * [Template Engine](https://github.com/dannyfrelink/Blok-Tech/wiki/Back-end-Week-2:-Templating-engine-research)
 * [Git](https://github.com/dannyfrelink/Blok-Tech/wiki/Project-Tech-Week-2:-Git)
 * [Text Editor, Linters & Formatters](https://github.com/dannyfrelink/Blok-Tech/wiki/Project-Tech-Week-3:-Development-environment)
+* [Coding Standards](https://github.com/dannyfrelink/Blok-Tech/wiki/Project-Tech-Week-4:-Coding-Standards)
 
 ### Front-end
 

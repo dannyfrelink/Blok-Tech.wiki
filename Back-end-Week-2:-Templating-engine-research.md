@@ -28,6 +28,10 @@ Underscore is een externe JavaScript library die ontwikkelaars de mogelijkheid g
 
 De Pug templating engine (voor Node.js) geeft ontwikkelaars de mogelijkheid om code te schrijven alsof het een paragraaf is die rechtstreeks uit een boek komt. Het biedt niet alleen de mogelijkheid om je code productiviteit te verbeteren, maar het helpt ook om gestroomlijnd met een team aan een project te werken. Pug geeft ook de mogelijkheid om WordPress thema's te creëren. Hiervoor moet je een plugin installeren met de naam Wordless.
 
+## Keuze Template Engine
+
+Aangezien ik met alle templating engines nog nooit heb gewerkt, moest ik puur een keuze maken op het onderzoek wat ik hierboven heb gedaan. Doordat Mustache en Handlebars met elkaar samen gaan en deze allebei aan de top van de lijst te vinden zijn, leek het mij verstandig om tussen deze twee te kiezen. Tussen deze twee sprak Handlebars mij het meeste aan en om die reden besloot ik om deze uit te proberen. Na het een tijdje uitgeprobeerd te hebben, merkte ik dat ik het prettig en overzichtelijk vond werken. Ook extra documentatie over hoe te werken met Handlebars hielp mij hierbij enorm.
+
 ## Bronnen
 
 Ivanovs, A. (2020, 7 augustus). Top 17 Templating Engines for JavaScript 2020. Colorlib. https://colorlib.com/wp/top-templating-engines-for-javascript/
